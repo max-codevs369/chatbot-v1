@@ -1,0 +1,18 @@
+@extends('layouts.login')
+
+@section('content')
+    @csrf
+    <div>
+        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+        <input type="email" name="email" id="email" value="{{ old('email') }}" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all" placeholder="nama@example.com">
+    </div>
+
+    <div>
+        <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Kata Sandi</label>
+        <input type="password" name="password" id="password" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all" placeholder="••••••••">
+    </div>
+
+    <button type="submit" class="w-full bg-gray-900 hover:bg-blue-600 text-white font-semibold py-3 rounded-xl transition-colors mt-2 shadow-md">
+        Masuk Sistem
+    </button>
+@endsection
